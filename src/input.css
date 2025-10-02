@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@font-face {
+  font-family: 'Open Sans';
+  src: url('/public/font/OpenSans-VariableFont.ttf') format('truetype');
+  font-weight: 400;
+}
+@font-face {
+  font-family: 'NanumSquareNeo';
+  src: url('/public/font/NanumSquareNeo-Variable.woff2') format('woff2');
+  font-weight: 700;
+}
+
+.btn {
+  @apply px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600;
+}
+
+.nav-item {
+  @apply flex items-center text-xl p-4 text-[#757786] gap-1 cursor-pointer rounded-[10px] transition duration-500
+  hover:(bg-white shadow-[0_1px_5px_#A2B1CF] border border-[#A2B1CF]);
+}
